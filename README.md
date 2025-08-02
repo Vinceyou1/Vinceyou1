@@ -1,16 +1,16 @@
-## Hi there 👋
+<link rel="stylesheet" href="https://cdn.brand.illinois.edu/illinois.css">
 
-<!--
-**Vinceyou1/Vinceyou1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hey, I'm Vincent! 👋
 
-Here are some ideas to get you started:
+*Student studying Computer Science at the University of Illinois,
+<span style="color:#FF5F05">Urbana</span>-<span style="color:#3370cc">Champaign</span>*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Here's some languages I've used
+[![My Languages](https://skillicons.dev/icons?i=cpp,python,ts,js,java,cs,swift,graphql)](https://skillicons.dev)
+
+### And some technologies
+[![My Technologies](https://skillicons.dev/icons?i=react,next,postgres,prisma,nodejs,linux,git,gcp,aws,docker,gatsby)](https://skillicons.dev)
+
+When I'm not coding, you can also find me playing sax or dragging my Spikeball net around.
+
+Feel free to reach out to me at vtyou2@ilinois.edu! 
