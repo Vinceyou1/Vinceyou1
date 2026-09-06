@@ -9,7 +9,7 @@
 [![My Languages](https://skillicons.dev/icons?i=cpp,python,ts,js,java,cs,swift,graphql)](https://skillicons.dev)
 
 ### And some technologies
-[![My Technologies](https://skillicons.dev/icons?i=react,next,postgres,prisma,nodejs,linux,git,gcp,aws,docker,gatsby)](https://skillicons.dev)
+[![My Technologies](https://skillicons.dev/icons?i=temporal,snowflake,react,postgres,nodejs,git,gcp,aws,docker,duckdb)](https://skillicons.dev)
 
 When I'm not coding, you can also find me playing sax or dragging my Spikeball net around.
 
